@@ -11,10 +11,6 @@
     naviterm = {
       url = "git+https://gitlab.com/detoxify92/naviterm.git";
     };
-    zen-browser = {
-      url = "github:youwen5/zen-browser-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     claude-code = {
       url = "github:sadjow/claude-code-nix";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -24,7 +24,7 @@ local uwsm_start = "uwsm app -- "
 
 -- Set programs that you use
 local terminal = "foot"
-local browser = "zen"
+local browser = "firefox"
 
 -------------------
 ---- AUTOSTART ----

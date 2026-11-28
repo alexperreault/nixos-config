@@ -14,11 +14,12 @@ in
     homeDirectory = "/home/alexp";
 
     packages = with pkgs; [
+      chromium
+      firefox
       htop
       inputs.claude-code.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.naviterm.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.nvim-conf.packages.${pkgs.stdenv.hostPlatform.system}.nvim
-      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
       just
       lazygit
       pika-backup

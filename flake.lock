@@ -204,8 +204,7 @@
         "home-manager": "home-manager",
         "naviterm": "naviterm",
         "nixpkgs": "nixpkgs_2",
-        "nvim-conf": "nvim-conf",
-        "zen-browser": "zen-browser"
+        "nvim-conf": "nvim-conf"
       }
     },
     "systems": {
@@ -235,26 +234,6 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
-        "type": "github"
-      }
-    },
-    "zen-browser": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795091293,
-        "narHash": "sha256-JUkgT0FFtwFTNjn+bA9AljIUNHnBm09XBMEy1Sb4Zvo=",
-        "owner": "youwen5",
-        "repo": "zen-browser-flake",
-        "rev": "dda00955fd67d2ff9975eafc78fef5f1e41c3b44",
-        "type": "github"
-      },
-      "original": {
-        "owner": "youwen5",
-        "repo": "zen-browser-flake",
         "type": "github"
       }
     }
