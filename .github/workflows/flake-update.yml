@@ -2,7 +2,8 @@ name: update flake.lock
 
 on:
   schedule:
-    - cron: "0 4 * * *"
+    # Friday 08:00 UTC (03:00/04:00 Toronto), the day before system.autoUpgrade (Sat 05:00)
+    - cron: "0 8 * * 5"
   workflow_dispatch:
 
 permissions:
