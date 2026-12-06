@@ -10,8 +10,6 @@
     withUWSM = true;
   };
 
-  # Started from hyprland.lua, not as a systemd service: graphical-session.target
-  # is also reached by the GNOME session on rve.
   programs.noctalia = {
     enable = true;
     recommendedServices.enable = true;
@@ -26,7 +24,6 @@
       config,
       pkgs,
       lib,
-      osConfig,
       ...
     }:
     {
@@ -154,9 +151,7 @@
         };
       };
 
-      # With a display manager, the session is picked there; a login shell
-      # inside the GNOME session must not exec into Hyprland.
-      programs.fish.loginShellInit = lib.mkIf (!osConfig.services.displayManager.gdm.enable) ''
+      programs.fish.loginShellInit = ''
         if uwsm check may-start
           exec uwsm start hyprland.desktop
         end
